@@ -1,0 +1,42 @@
+# Speak It
+# Format: situation | model answer | key words that must be used (comma; "/" = either one) | tip | topic
+Tell a friend you couldn't come yesterday because you were sick.|Sorry, I couldn't come yesterday because I was sick.|couldn't/could not,was|Past time → couldn't + was.|was / were
+Say there were many people at the station.|There were a lot of people at the station.|there were|Many people + past → there were.|was / were
+Say you have lived in your city for five years.|I have been living here for 5 years.|have,for|Until now → have been living / have lived + for.|present perfect
+Ask someone how long they have been waiting.|How long have you been waiting?|how long have you been|How long + have you been + -ing?|present perfect
+Tell your manager you just finished the task.|I have just finished the task.|have,finished|Just now → I've just finished.|present perfect
+Ask a friend if they have ever been to Goa.|Have you ever been to Goa?|have you ever been|Have you ever + been?|present perfect
+Tell a friend you have known him for ten years.|I have known you for 10 years.|have known,for|"Know" until now → have known (not "am knowing").|present perfect
+Say your phone hasn't been working since yesterday.|My phone hasn't been working since yesterday.|has not been working/has not worked,since|Since yesterday until now → hasn't been working.|present perfect
+Say you have been learning English for two months.|I have been learning English for 2 months.|have been learning,for|Started in the past, still going → have been + -ing.|present perfect
+Ask your colleague politely to send you the report.|Could you please send me the report?|could you/can you/would you,send|Polite request → Could you please…?|polite requests
+Ask the waiter for the bill.|Could we have the bill, please?|could we have/can we have/could i have/can i have/can i get/could i get,bill|"Could we have the bill, please?"|polite requests
+Say you didn't understand and ask them to explain again.|Sorry, I didn't understand. Could you explain that again?|did not understand/did not get,again|"I didn't understand" — not "I am not understanding".|polite requests
+Ask a colleague if they could check your code.|Could you check my code when you get a chance?|could you/can you/would you,check|Polite request → Could you…?|polite requests
+Ask your colleague if they can join the meeting at 3.|Can you join the meeting at 3?|can you/could you,join|Question → Can you + verb?|polite requests
+Introduce yourself and your job in one sentence.|Hi, I'm Arjun and I work as a data engineer.|i am/my name is,work|Don't start with "Myself". Say "I'm…" or "My name is…".|introductions
+Ask someone where they are from.|Where are you from?|where are you from|Where are you from? — "are" comes before "you".|questions
+Ask where the nearest ATM is, politely.|Excuse me, where is the nearest ATM?|where is/how do i get to|Start with "Excuse me".|questions
+Disagree politely with a colleague's idea.|I see your point, but I don't think it will work.|but,i do not think/i am not sure|"I see your point, but…" sounds polite.|opinions
+Say you will call someone when you get home.|I'll call you when I get home.|call,when i get/when i reach|No "will" after "when".|future
+Say you are going to visit your parents this weekend.|I'm going to visit my parents this weekend.|going to/will,visit|Plans → I'm going to + verb.|future
+Explain to your manager why you are late (traffic).|Sorry I'm late. I got stuck in traffic.|sorry,late,traffic|Say sorry first, then the reason in past tense.|apologizing
+Say that if you had more time, you would learn the guitar.|If I had more time, I would learn the guitar.|if i had,would|Imagining → If I had…, I would…|if / wish
+Say you wish you had more free time.|I wish I had more free time.|i wish i had|I wish + past form: I wish I had.|if / wish
+Tell someone you used to play cricket as a child.|I used to play cricket when I was a child.|used to play|Past habit → used to + verb.|used to
+Say your brother doesn't like coffee.|My brother doesn't like coffee.|does not like|He / she → doesn't like (no -s on like).|do / does
+Say the meeting starts at 10 tomorrow.|The meeting starts at 10 tomorrow.|meeting starts|Schedules → present simple: starts.|present simple
+Say what you were doing when the power went off.|I was watching TV when the power went off.|was,when|Action in progress in the past → was + -ing.|past continuous
+Say you had already eaten when they arrived.|I had already eaten when they arrived.|had already eaten/had eaten|The earlier past action → had + past participle.|past perfect
+Say you are looking forward to meeting them.|I'm looking forward to meeting you.|looking forward to meeting|Look forward to + -ing.|verb patterns
+Suggest going out for dinner together.|Shall we go out for dinner tonight?|shall we/let us/why do not we/how about|Suggestions → Shall we…? / Let's… / How about…?|verb patterns
+Say each of your friends has a car.|Each of my friends has a car.|each of,has|"Each of" → singular: has.|is / are
+Say the work will be finished by Friday.|The work will be finished by Friday.|will be finished/will be done/will be completed,friday|Passive future → will be + past participle.|passive
+Say you made a mistake in the report.|I made a mistake in the report.|made a mistake|We MAKE mistakes.|word choice
+Say your friend told you to wait outside.|My friend told me to wait outside.|told me to|tell + person: told me to…|word choice
+Say you are not good at public speaking yet.|I'm not good at public speaking yet.|good at|good AT something.|prepositions
+Say it depends on the weather.|It depends on the weather.|depends on|depends ON.|prepositions
+Interview: say how many years of experience you have.|I have 3 years of experience in data engineering.|i have,experience|Say "I have…", never "I am having…".|interviews
+Interview: tell one of your strengths.|One of my strengths is that I learn new tools quickly.|one of my strengths is/my strength is/my biggest strength is|"One of my strengths IS" — singular verb.|interviews
+Interview: say why you want this job.|I want this job because I enjoy solving data problems.|want,because|Give one clear reason with "because".|interviews
+Tell your friend not to worry, they will do better next time.|Don't worry, you'll do better next time.|do not worry,will do better|"Don't worry" — not "Don't tension".|word choice

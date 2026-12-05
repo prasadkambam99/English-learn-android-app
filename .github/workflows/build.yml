@@ -1,0 +1,43 @@
+name: Build APK
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Build APK
+        run: gradle assembleDebug --no-daemon --stacktrace
+
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk FluentFast.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FluentFast-apk
+          path: FluentFast.apk
+
+      - name: Publish to Releases (easy phone download)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest FluentFast.apk \
+            --title "Fluent Fast - latest build (#${{ github.run_number }})" \
+            --notes "Download FluentFast.apk on your phone and install it. New builds install over the old one and keep your progress."

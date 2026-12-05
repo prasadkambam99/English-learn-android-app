@@ -1,0 +1,65 @@
+# Right Verb
+# Format: sentence with ___ | correct | wrong1;wrong2 | simple rule | topic
+There ___ a lot of people at the party yesterday.|were|was;are|Many people (plural) + past time → were.|was / were
+My friend and I ___ late for the meeting yesterday.|were|was;is|"My friend and I" = two people → were.|was / were
+If I ___ you, I would take that job.|were|am;will be|In imaginary "if" sentences, use "were" for everyone: If I were you…|was / were
+The news ___ really surprising.|was|were|"News" is always singular: the news was / the news is.|was / were
+I ___ very tired last night, so I slept early.|was|were;am|I / he / she / it + past → was.|was / were
+Everyone in my team ___ working from home today.|is|are|Everyone, everybody, someone, nobody → singular → is.|is / are
+Neither of them ___ ready yet.|is|are|"Neither of…", "each of…", "one of…" → singular verb.|is / are
+My parents ___ coming to visit next week.|are|is|Parents = plural → are.|is / are
+There ___ some water in the bottle.|is|are|Uncountable things (water, money, information, advice) → is.|is / are
+One of my friends ___ in Canada.|lives|live;living|"One of my friends" = one person → lives.|is / are
+Each student ___ a laptop.|has|have;having|Each / every + singular verb → has.|is / are
+I ___ here since morning.|have been|am;was|From a past time until now → have been (not "am").|present perfect
+I ___ in this company for three years.|have been working|am working;work|Started in the past and still continuing → have been + -ing.|present perfect
+___ you ever been to Goa?|Have|Did;Are|Life experience with "ever" → Have you ever + past participle?|present perfect
+How long ___ you been waiting?|have|are;did|How long + have you been + -ing?|present perfect
+I ___ him for ten years.|have known|know;am knowing|"Know" for a time up to now → have known.|present perfect
+This is the best movie I ___ seen.|have ever|ever;had ever|"The best … I have ever seen."|present perfect
+My phone ___ working since yesterday.|hasn't been|isn't;didn't|Since yesterday until now → hasn't been working.|present perfect
+I ___ finished my work. Can we go now?|have just|just have;had just|Just now → have just + past participle.|present perfect
+She ___ to Delhi last month.|went|has gone;goes|Finished time (last month, yesterday, in 2020) → simple past.|past vs present perfect
+I ___ my homework yesterday.|did|have done;do|"Yesterday" → simple past. Never "have done … yesterday".|past vs present perfect
+He ___ know the answer.|doesn't|don't;isn't|He / she / it → doesn't + base verb.|do / does
+___ she like coffee?|Does|Do;Is|Questions with he / she / it → Does + base verb?|do / does
+She ___ English every day to improve.|speaks|speak;speaking|He / she / it in present simple → add -s: speaks.|present simple
+The meeting ___ at 10 am tomorrow.|starts|start;starting|Timetables and schedules use present simple: the train leaves, the meeting starts.|present simple
+What ___ you do last weekend?|did|do;were|Question about the past → did + base verb (do, go, eat).|did + base verb
+I didn't ___ him at the station.|see|saw;seen|After did / didn't, always the base verb: didn't see, didn't go.|did + base verb
+Where ___ going?|are you|you are;you|In questions, the verb comes before the person: Where are you going?|questions
+Can you tell me where ___?|the station is|is the station;station is it|Inside "Can you tell me…" use normal order: where the station is.|questions
+I ___ two brothers.|have|am having;having|"Have" for owning is not used with -ing: I have two brothers.|wrong -ing use
+I ___ what you mean.|understand|am understanding;understanding|Understand, know, like, want, need → not used with -ing.|wrong -ing use
+By the time we reached, the movie ___.|had started|has started;starts|The earlier of two past actions → had + past participle.|past perfect
+When I reached the office, my boss ___ already left.|had|has;was|Earlier past action → had left.|past perfect
+We ___ dinner when the power went off.|were having|had;are having|An action in progress in the past that got interrupted → was / were + -ing.|past continuous
+I ___ you tomorrow after the meeting.|will call|call;calling|A promise or decision about the future → will.|future
+I'm used to ___ early.|waking up|wake up;woke up|"Be used to" (= normal for me) + -ing.|verb patterns
+I used to ___ cricket every evening as a kid.|play|playing;played|"Used to" (past habit) + base verb.|used to
+I ___ go to the gym, but now I don't.|used to|use to;was used to|A past habit that stopped → used to + verb.|used to
+I'm looking forward to ___ you.|meeting|meet;met|"Look forward to" + -ing.|verb patterns
+Please let me ___ when you reach home.|know|to know;knowing|let + person + base verb (no "to").|verb patterns
+He made me ___ the whole report again.|write|to write;writing|make + person + base verb.|verb patterns
+I want ___ a new phone.|to buy|buy;buying|want + to + verb.|verb patterns
+I suggest ___ a bit earlier.|leaving|to leave;leave|suggest + -ing.|verb patterns
+He ___ have left already. His bag is not here.|must|should;can|A strong guess from evidence → must have.|modals
+You ___ smoke here. It's not allowed.|mustn't|don't have to;needn't|mustn't = not allowed. don't have to = not necessary.|modals
+___ you help me with this, please?|Could|Should;Must|Polite request → Could you…?|modals
+I wish I ___ more time.|had|have;will have|After "I wish" (about now) → past form: I wish I had.|if / wish
+If it ___ tomorrow, we'll cancel the trip.|rains|will rain;rained|In the "if" part about the future → present simple (no "will").|if / wish
+If I had known, I ___ you.|would have told|would tell;will tell|Imagining the past → would have + past participle.|if / wish
+The work ___ by Friday.|will be finished|will finish;finishing|Passive (who does it is not important): be + past participle.|passive
+This house ___ in 1990.|was built|built;was build|Passive past: was / were + past participle.|passive
+I ___ a mistake yesterday.|made|did;make|We MAKE a mistake (not "do").|word choice
+Can you ___ me a favour?|do|make;give|We DO a favour.|word choice
+He ___ me to come early.|told|said;say|tell + person (told me). say + words (said that…).|word choice
+He said that he ___ tired.|was|is;were|Reported speech moves back one step: "I am tired" → he said he was tired.|reported speech
+She asked me where I ___.|lived|live;do I live|Reported question: normal order and past form → where I lived.|reported speech
+I'm not good ___ speaking in public.|at|in;on|good at / bad at + -ing.|prepositions
+She's married ___ a doctor.|to|with;by|married TO someone.|prepositions
+It depends ___ the weather.|on|of;from|depends ON.|prepositions
+I've been living here ___ 2019.|since|for;from|since + starting point (2019, Monday, morning).|since / for
+I've been living here ___ five years.|for|since;from|for + length of time (five years, two hours).|since / for
+It's time we ___ home.|went|go;going|"It's time + we / you" + past form: It's time we went.|advanced
+I'd rather you ___ tell anyone.|didn't|don't;not|"I'd rather you" + past form.|advanced

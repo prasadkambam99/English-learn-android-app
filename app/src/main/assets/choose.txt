@@ -1,0 +1,33 @@
+# Right Sentence (real situations)
+# Format: situation | best sentence | wrong1;wrong2 | tip | topic
+You want to ask your manager for leave tomorrow.|Could I take leave tomorrow, please?|I want leave tomorrow, give me.;Tomorrow I am wanting leave.|Ask politely with "Could I…, please?"|polite requests
+You didn't hear what someone said.|Sorry, could you say that again?|What? Repeat.;Come again what you told?|"Sorry, could you say that again?" is polite and natural.|polite requests
+You want someone to speak more slowly.|Could you speak a bit more slowly, please?|Speak slow.;Tell slowly slowly.|"A bit more slowly, please" sounds polite.|polite requests
+You want to join a meeting a few minutes late.|Is it okay if I join a few minutes late?|I will join late, it's okay?;Can I join little late or not?|"Is it okay if I…?" asks permission naturally.|polite requests
+Asking the waiter for the bill.|Could we have the bill, please?|Give the bill.;Bill please bring fast.|"Could we have the bill, please?" is polite.|polite requests
+Meeting someone new at work.|Hi, I'm Rahul. Nice to meet you.|Myself Rahul.;I am Rahul only.|Don't say "Myself Rahul". Say "I'm Rahul" or "My name is Rahul".|introductions
+Your friend asks how your weekend was. It was good.|It was great, thanks! I went out with my family.|It is good, I am going out with family.;Weekend was good, I went with family out.|Talk about the past with past tense: was, went.|small talk
+Asking someone about their job.|What do you do?|What is your good name and job?;Which work are you doing?|"What do you do?" asks about someone's job.|small talk
+It's lunchtime and you are hungry.|I'm starving. Shall we grab lunch?|I am hungry feeling, let's go lunch.;Hunger is there, come lunch.|"Shall we…?" suggests doing something together.|small talk
+You are late for a meeting.|Sorry I'm late. I got stuck in traffic.|Sorry for late, traffic was there.;I am late because of traffic was there.|Say "Sorry I'm late" and give the reason in past tense.|apologizing
+You want to tell your team you finished the task (just now).|I've finished the task.|I have finished the task yesterday.;I am finished the task.|Just done → I've finished. With "yesterday" → I finished.|present perfect
+You want to know how long someone has lived in this city.|How long have you been living here?|Since when you are living here?;From how many years you are living here?|Use "How long have you been + -ing?"|present perfect
+Asking the price in a shop.|How much is this?|What is the rate of this one?;How much this is?|In questions, "is" comes before "this": How much is this?|questions
+Asking for directions.|Excuse me, how do I get to the metro station?|Where is metro station going?;Metro station which way is?|Start with "Excuse me", then "how do I get to…?"|questions
+Interview: tell them your experience.|I have three years of experience in data engineering.|I am having three years experience in data engineering.;I am in data engineering since three years.|Don't use "am having" for experience. Say "I have … years of experience".|interviews
+Interview: explain why you left your last job.|I was looking for more challenging work.|I am leaving because no growth was there.;Because growth was not there so I left.|Never use "because" and "so" together.|interviews
+Interview: ask about the next steps.|What are the next steps in the process?|What is the next process?;After this what will happen?|"What are the next steps?" sounds professional.|interviews
+You disagree politely in a meeting.|I see your point, but I think we should test it first.|No, you are wrong.;I am not agree with you.|"I see your point, but…" disagrees politely. Never "I am not agree".|opinions
+You agree with a colleague.|I agree with you.|I am agree with you.;I agreeing with you.|"Agree" is a verb: I agree (not "I am agree").|opinions
+On a phone call, you need the other person to wait.|Could you hold on a second, please?|Wait, I am coming.;One minute, hold.|"Could you hold on a second?" is natural phone English.|phone calls
+On a call, you want to know who is speaking.|Who am I speaking with?|Who is this speaking?;Who are you?|"Who am I speaking with?" is polite.|phone calls
+Ending a phone call politely.|Okay, talk to you later. Bye!|Okay, keep the phone.;Cut the call now.|"Keep the phone" is not English. Say "Talk to you later. Bye!"|phone calls
+You need a colleague to send you a file.|Could you send me the file when you get a chance?|Send me file fast.;Please do the needful.|"Do the needful" sounds old. Say exactly what you need.|work emails
+Telling someone you will reply later.|I'll get back to you by this evening.|I will revert back to you.;I will revert you.|"Revert back" is wrong. Say "get back to you".|work emails
+Offering help to a colleague.|Do you need any help with that?|You want help?;Shall I can help you?|"Do you need any help?" or "Can I help you?"|offers
+You didn't understand the instructions.|Sorry, I didn't quite get that. Could you explain it again?|I am not understanding.;Not understood, again tell.|"I didn't get that" / "I don't understand" — not "I am not understanding".|wrong -ing use
+Explaining why you couldn't come yesterday.|I couldn't come yesterday because I wasn't feeling well.|I can't come yesterday because I am not well.;Yesterday I not came, I was not well.|Past time → couldn't, wasn't.|was / were
+Talking about your plan for tonight.|I'm going to watch a movie tonight.|I will going to watch movie tonight.;Tonight I watch going movie.|Plans → am / is / are going to + verb.|future
+Telling a colleague you are on your way.|I'm on my way. I'll be there in ten minutes.|I am coming in ten minutes there.;I am reaching in ten minutes.|"I'll be there in ten minutes" is natural.|future
+Complimenting a presentation.|That was a great presentation. Really clear!|Your presentation was too good.;Very much nice presentation.|"Too good" means more than needed. Say "really good" or "great".|word choice
+Your friend is upset about failing a test.|Don't worry, you'll do better next time.|Don't tension.;Take it easy, no tension.|"Don't tension" is not English. Say "Don't worry" or "Don't stress".|word choice

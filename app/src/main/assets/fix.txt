@@ -1,0 +1,37 @@
+# Fix the Mistake
+# Format: wrong sentence | correct sentence | wrong1;wrong2 | tip | topic
+He don't like spicy food.|He doesn't like spicy food.|He not like spicy food.;He doesn't likes spicy food.|He / she / it → doesn't + base verb.|do / does
+She doesn't knows the answer.|She doesn't know the answer.|She don't know the answer.;She not knows the answer.|After doesn't, no -s: doesn't know.|do / does
+I am knowing him since 2015.|I have known him since 2015.|I know him since 2015.;I am known him since 2015.|Since + a past time → have known.|present perfect
+I have went there many times.|I have been there many times.|I have go there many times.;I had went there many times.|have + past participle (been, gone), never "have went".|present perfect
+Where you are going?|Where are you going?|Where you going?;Where going you are?|Question: question word + are + you.|questions
+I want to know that where is the bank.|I want to know where the bank is.|I want to know where is the bank.;I want know that where the bank is.|Hidden question → normal order: where the bank is.|questions
+I have seen him yesterday.|I saw him yesterday.|I had seen him yesterday.;I have saw him yesterday.|"Yesterday" → simple past.|past vs present perfect
+She is having a car.|She has a car.|She have a car.;She having a car.|Owning → has, not "is having".|wrong -ing use
+Myself Priya, from Pune.|I'm Priya, from Pune.|Me Priya, from Pune.;Myself is Priya, from Pune.|Never introduce yourself with "Myself".|introductions
+I am coming from Bangalore. (You live there.)|I'm from Bangalore.|I am from coming Bangalore.;I came from Bangalore originally born.|Where you live or grew up → I'm from…|introductions
+We discussed about the project.|We discussed the project.|We discussed on the project.;We were discuss the project.|"Discuss" takes no "about".|prepositions
+She is senior than me.|She is senior to me.|She is more senior than me only.;She is seniorer than me.|senior / junior + TO.|prepositions
+Please revert back to me.|Please get back to me.|Please revert back me.;Please reverting to me.|"Revert back" → "get back to me" or "reply".|word choice
+I didn't went to office.|I didn't go to the office.|I don't went to office.;I not went to office.|didn't + base verb (go).|did + base verb
+Did you ate lunch?|Did you eat lunch?|Do you ate lunch?;Did you eaten lunch?|Did + base verb (eat).|did + base verb
+He is more taller than me.|He is taller than me.|He is most taller than me.;He is more tall than me.|Don't use "more" with -er words.|comparisons
+I am working here since two years.|I have been working here for two years.|I am working here for two years.;I worked here since two years.|Up to now → have been + -ing. Length of time → for.|since / for
+He is working in this company from 2020.|He has been working at this company since 2020.|He is working at this company since 2020.;He works in this company from 2020.|Start date → since. Until now → has been + -ing.|since / for
+Each of the students have a book.|Each of the students has a book.|Each of the students having a book.;Each of the student have a book.|"Each of" → singular verb: has.|is / are
+There is many people here.|There are many people here.|There have many people here.;There is many peoples here.|Plural → there are.|is / are
+I am agree with you.|I agree with you.|I am agreed with you.;I agreeing with you.|"Agree" is a verb: I agree.|opinions
+Can you borrow me your pen?|Can you lend me your pen?|Can you borrow your pen to me?;Can I lend your pen?|LEND = give for a time. BORROW = take for a time.|word choice
+He said me to wait.|He told me to wait.|He said to me wait.;He telled me to wait.|tell + person: told me.|word choice
+What is your good name?|May I know your name?|What your name is?;Tell your good name.|"Good name" isn't used outside India. Say "What's your name?"|word choice
+Today morning I woke up late.|This morning I woke up late.|Today's morning I woke late.;In today morning I woke up late.|This morning / this evening — not "today morning".|word choice
+I am having a doubt.|I have a question.|I am doubting a question.;I have a doubt on.|Outside India, "doubt" means "not believe". Say "I have a question".|word choice
+Kindly do the needful.|Could you please take care of this?|Kindly do the necessary needful.;Please do needful immediately.|Say clearly and politely what you need.|work emails
+Although it was raining, but we went out.|Although it was raining, we went out.|Although it was raining, so we went out.;But although it was raining, we went out.|Use only one: "although" OR "but".|linking words
+Because I was tired, so I slept early.|Because I was tired, I slept early.|Because I was tired, therefore I slept early.;I was tired, because I slept early.|Don't use "because" and "so" together.|linking words
+She explained me the problem.|She explained the problem to me.|She explained to me problem.;She explained me about the problem.|explain something TO someone.|verb patterns
+I will call you after I will reach home.|I'll call you when I get home.|I will call you when I will reach home.;I call you after I will reach home.|No "will" after when / after / before.|future
+If I will get time, I will call you.|If I get time, I'll call you.|If I got time, I will call you.;If I will got time, I call you.|No "will" in the "if" part.|if / wish
+Let's go for a walk, isn't it?|Let's go for a walk, shall we?|Let's go for a walk, no?;Let's go for a walk, isn't?|The tag for "Let's…" is "shall we?"|question tags
+You are coming tomorrow, isn't it?|You're coming tomorrow, aren't you?|You are coming tomorrow, no?;You're coming tomorrow, isn't you?|Match the tag: you are → aren't you?|question tags
+I and my friend went shopping.|My friend and I went shopping.|Me and my friend went shopping.;My friend and me went shopping.|Put the other person first: my friend and I.|word order
